@@ -1,0 +1,28 @@
+<Reserved keywords that is not Variable names>
+
+DATA TYPES:
+int, byte, short, long, float, double, char, boolean, void
+
+CONDITIONS:
+if, else, switch, case, default
+
+LOOPS:
+for, while, do, break, continue
+
+OOP:
+class, interface, extends, implements, this, super, new
+
+ACCESS MODIFIERS:
+public, private, protected
+
+OTHER MODIFIERS:
+static, final, abstract, synchronized, native, strictfp, transient, volatile
+
+EXCEPTION HANDLING:
+try, catch, finally, throw, throws
+
+OTHER:
+return, import, package, instanceof, enum, assert, const, goto
+
+LITERALS (NOT KEYWORDS, BUT ALSO CANNOT BE VARIABLE NAMES):
+true, false, null
